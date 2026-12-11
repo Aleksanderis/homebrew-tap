@@ -3,24 +3,24 @@ class Geeratya < Formula
   desc "Keyboard-first terminal client for Jira Cloud"
   homepage "https://github.com/Aleksanderis/Geeratya"
   license "MIT"
-  version "0.12.0"
+  version "0.13.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Aleksanderis/Geeratya/releases/download/v0.12.0/geeratya-0.12.0-osx-arm64.tar.gz"
-      sha256 "bbdfdfaa058656eb88562698fb898850aa5d29fdd45d901f20957b1315f92dde"
+      url "https://github.com/Aleksanderis/Geeratya/releases/download/v0.13.0/geeratya-0.13.0-osx-arm64.tar.gz"
+      sha256 "d20b65be5bbd908790cc11fbddabb13ba1d2ed406cd4ac48f89bfacb0264b45b"
     end
   end
 
   on_linux do
     depends_on "openssl@3"
     on_intel do
-      url "https://github.com/Aleksanderis/Geeratya/releases/download/v0.12.0/geeratya-0.12.0-linux-x64.tar.gz"
-      sha256 "1f49df37a33ed5bf2f0286fe365abf18cff8a1313e62be78305448da58007063"
+      url "https://github.com/Aleksanderis/Geeratya/releases/download/v0.13.0/geeratya-0.13.0-linux-x64.tar.gz"
+      sha256 "aa98e17cdd2618f86cc3631941186616db852063fb2dd57fb451b48d67be1723"
     end
     on_arm do
-      url "https://github.com/Aleksanderis/Geeratya/releases/download/v0.12.0/geeratya-0.12.0-linux-arm64.tar.gz"
-      sha256 "a10d4be9d24736d844ccc15d3eeca64acb0d0952ff8ecd35802d698d8cd59f24"
+      url "https://github.com/Aleksanderis/Geeratya/releases/download/v0.13.0/geeratya-0.13.0-linux-arm64.tar.gz"
+      sha256 "2bf8dd615ada0571de5d81613d88d35177368ef64a41ba14dfe21961f5e072f6"
     end
   end
 
