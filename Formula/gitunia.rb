@@ -8,19 +8,19 @@ class Gitunia < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/Aleksanderis/Gitunia/releases/download/v0.21.0/gitunia-0.21.0-osx-arm64.tar.gz"
-      sha256 "1c7e1a9059f45ef627e4dc99a68844cde42397ed0e429c719013056f463abb32"
+      url "https://github.com/Aleksanderis/Gitunia/releases/download/v0.21.1/gitunia-0.21.1-osx-arm64.tar.gz"
+      sha256 "ed50eca32cf7719b7fa8316fc4c67aa7265b92e430fd04dd95884ad98336a5e1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Aleksanderis/Gitunia/releases/download/v0.21.0/gitunia-0.21.0-linux-x64.tar.gz"
-      sha256 "cc24596573c44bbb5d5ade0751ee61004e914f13582c91fa172e77edbef8bb81"
+      url "https://github.com/Aleksanderis/Gitunia/releases/download/v0.21.1/gitunia-0.21.1-linux-x64.tar.gz"
+      sha256 "3f9d80cfbd403848466116d65539c7bcf4e7587ef986419769620d931c5b8e36"
     end
     on_arm do
-      url "https://github.com/Aleksanderis/Gitunia/releases/download/v0.21.0/gitunia-0.21.0-linux-arm64.tar.gz"
-      sha256 "7ed787e8636b115d5c5c960ecfa33f3051cfc657b64d300e009a3b66087d59bc"
+      url "https://github.com/Aleksanderis/Gitunia/releases/download/v0.21.1/gitunia-0.21.1-linux-arm64.tar.gz"
+      sha256 "128fa5e732921a079e724589e642ec5f9c54b8b7db1ca7d6adf57c205a93fa59"
     end
   end
 
